@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hover Card with Clear Top Text</title>
+<style>
+body {
+    background: none;
+    font-family: <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">ico, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 50px;
+}
+
+.image-card {
+    position: relative;
+    width: 230px;
+    height: 200px;
+    border-radius: 30px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.45s ease, box-shadow 0.45s ease;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease, filter 0.45s ease;
+    border-radius: 30px;
+}
+
+/* Shadow viền vàng pastel khi hover */
+.image-card:hover {
+    transform: scale(1.12) translateY(-10px);
+    box-shadow: 
+        0 0 35px rgba(255,223,186,0.65),
+        0 0 70px rgba(255,223,186,0.5),
+        0 0 50px rgba(255,223,186,0.55),
+        0 0 80px rgba(255,223,186,0.45),
+        0 0 100px rgba(255,223,186,0.4);
+}
+
+.image-card:hover img {
+    transform: scale(1.15);
+    filter: brightness(1.15) contrast(1.05);
+}
+
+/* Text riêng, nằm ở trên ảnh */
+.image-card .overlay {
+    position: absolute;
+    top: 15px;  /* cách cạnh trên */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 223, 186, 0.9); /* mờ nhẹ nhưng rõ ràng */
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 12px;
+    opacity: 0;
+    transition: opacity 0.45s ease;
+    pointer-events: none;
+    text-align: center;
+}
+
+/* Hiện text khi hover */
+.image-card:hover .overlay {
+    opacity: 1;
+}
+</style>
+</head>
+<body>
+
+<div class="image-card">
+    <img src="https://maisonfleuret.fr/cdn/shop/files/B1F0A2C5-5AAD-4F9C-9B51-518D12880FF5.jpg?v=1741986913&width=713" alt="Cake">
+    <div class="overlay">Croissant</div>
+</div>
+
+<div class="image-card">
+    <img src="https://maisonfleuret.fr/cdn/shop/files/11_effeb9d1-01e3-4cce-b056-71091f314b8c.jpg?v=1741981053&width=713" alt="Pastry">
+    <div class="overlay">Macarons</div>
+</div>
+
+<div class="image-card">
+    <img src="https://maisonfleuret.fr/cdn/shop/files/12_45ad86a5-f4f7-486d-b3e1-c91f4ba94879.jpg?v=1740766919&width=713" alt="Cookies">
+    <div class="overlay">Choux</div>
+</div>
+
+<div class="image-card">
+    <img src="https://maisonfleuret.fr/cdn/shop/files/7_5f26a72a-ebae-428d-a6bd-6ca8582fda4f.jpg?v=1740766753&width=713" alt="Buns">
+    <div class="overlay">Eclairs</div>
+</div>
+
+</body>
+</html>
+
+
+
